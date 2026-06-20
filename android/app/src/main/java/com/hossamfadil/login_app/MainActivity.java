@@ -1,4 +1,4 @@
-package com.hossamfadil.login_app;
+package com.hossamfadil.masakimia;
 
 import io.flutter.embedding.android.FlutterActivity;
 

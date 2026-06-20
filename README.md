@@ -1,10 +1,10 @@
-# login_app
+# masakimia
 
 SignUp and Login using this app with its simple and stunning UI
 
 ## Output
 
-<img src="assets/images/login.png" alt="login_app" align="center" height="780" width="360">
+<img src="assets/images/login.png" alt="masakimia" align="center" height="780" width="360">
 
 ### What i used
 

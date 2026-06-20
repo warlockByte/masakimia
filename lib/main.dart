@@ -1,8 +1,8 @@
 import 'package:flutter/material.dart';
-import 'package:login_app/screens/home_screen.dart';
-import 'package:login_app/screens/login_screen.dart';
-import 'package:login_app/screens/signup_screen.dart';
-import 'package:login_app/screens/welcome.dart';
+import 'package:masakimia/screens/home_screen.dart';
+import 'package:masakimia/screens/login_screen.dart';
+import 'package:masakimia/screens/signup_screen.dart';
+import 'package:masakimia/screens/welcome.dart';
 import 'package:firebase_core/firebase_core.dart';
 
 void main() async {
