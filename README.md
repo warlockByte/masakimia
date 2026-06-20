@@ -4,10 +4,10 @@ SignUp and Login using this app with its simple and stunning UI
 
 ## Output
 
-<img src="assets/images/UI1.JPEG" alt="masakimia" align="center" height="780" width="360">
-<img src="assets/images/UI2.JPEG" alt="masakimia" align="center" height="780" width="360">
-<img src="assets/images/UI3.JPEG" alt="masakimia" align="center" height="780" width="360">
-<img src="assets/images/PT.JPEG" alt="masakimia" align="center" height="780" width="360">
+<img src="assets/images/UI1.jpeg" alt="masakimia" align="center" height="780" width="360">
+<img src="assets/images/UI2.jpeg" alt="masakimia" align="center" height="780" width="360">
+<img src="assets/images/UI3.jpeg" alt="masakimia" align="center" height="780" width="360">
+<img src="assets/images/PT.jpeg" alt="masakimia" align="center" height="780" width="360">
 
 
 ### What i used
